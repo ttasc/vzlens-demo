@@ -1,0 +1,1 @@
+(()=>{let t='aqua';try{t=localStorage.getItem('vzlens-v7-theme')||t}catch(e){}if(!['aqua','rose','lilac','honey','lagoon','plum'].includes(t))t='aqua';document.documentElement.dataset.theme=t;})();
