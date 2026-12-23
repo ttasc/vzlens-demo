@@ -111,3 +111,27 @@ body{background:radial-gradient(ellipse at 4% 8%,var(--tint) 0,transparent 36%),
 @media(max-width:1099px){.discovery-bento{display:flex;flex-direction:column;gap:16px}.discovery-bento .category-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.discovery-bento .brand-tile{min-height:90px}}
 @media(max-width:767px){body{background-attachment:scroll}.discovery-bento{margin-top:14px;gap:12px}.discovery-bento>.container{padding:12px}.discovery-bento .brand-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-bento .category-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-bento .brand-tile,.discovery-bento .category-tile{min-height:82px}.discovery-bento .tile-wordmark{font-size:15px}.discovery-bento .tile-desc{font-size:10px}.discovery-bento .compact-head h2{font-size:23px}.discovery-bento .compact-head p{font-size:12px}.back-top{right:max(10px,env(safe-area-inset-right));bottom:calc(71px + env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:reduce){.back-top{transition:none}}
+
+/* V7.1 — full-width brand showcase, then channels, then categories. */
+#brands{position:relative;isolation:isolate;overflow:hidden;padding:clamp(18px,3vw,38px);margin-top:clamp(18px,2.5vw,32px);background:radial-gradient(ellipse at 8% 5%,var(--tint),transparent 66%),radial-gradient(ellipse at 100% 85%,var(--alt),transparent 60%),linear-gradient(135deg,var(--mist),var(--white));border:1px solid var(--border)}
+#brands .section-head{position:relative;margin-inline:auto;text-align:center;align-items:center;margin-bottom:clamp(19px,2.5vw,30px)!important}
+#brands .section-head h2{font-size:clamp(28px,3.3vw,46px);line-height:1.15;margin:8px 0;color:var(--ink)}
+#brands .section-head p{font-size:clamp(13px,1.1vw,16px);margin-inline:auto}
+#brands .brand-tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+#brands .brand-tile{min-width:0;min-height:110px;gap:9px;padding:15px 40px 15px 15px;border-radius:17px;box-shadow:0 4px 16px var(--theme-shadow);transition:transform .2s,box-shadow .2s,border-color .2s}
+#brands .brand-tile[data-brand]{min-height:clamp(124px,12vw,168px)}
+#brands .brand-tile[data-brand] .tile-logo{height:clamp(58px,6vw,86px);max-width:100%}
+#brands .brand-tile[data-brand] .tile-logo img{max-width:90%;height:100%;width:auto;object-fit:contain}
+#brands .tile-desc{font-size:clamp(11px,1vw,14px);line-height:1.35}
+#brands .tile-wordmark{font-size:clamp(16px,1.9vw,26px);overflow-wrap:anywhere;line-height:1.2}
+#brands .tile-arrow{width:29px;height:29px;right:11px}
+#brands .brand-caption{font-size:12px;line-height:1.45;margin-top:18px}
+#brands .brand-caption .text-link{font-size:12px}
+#brands .brand-tile:hover{transform:translateY(-3px);border-color:var(--teal);box-shadow:0 8px 24px var(--theme-shadow)}
+#categories{background:linear-gradient(150deg,var(--alt),var(--white));margin-top:clamp(20px,2.5vw,32px)}
+#categories .category-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#categories .category-tile{min-width:0;min-height:103px}
+#categories .cat-text{min-width:0}
+@media(max-width:767px){#brands{padding:16px 12px;margin-top:15px;border-radius:18px}#brands .section-head h2{font-size:26px}#brands .section-head p{font-size:12px}#brands .brand-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#brands .brand-tile{min-height:93px;padding:10px 24px 10px 8px;gap:5px;border-radius:12px}#brands .brand-tile[data-brand]{min-height:108px}#brands .brand-tile[data-brand] .tile-logo{height:48px}#brands .tile-arrow{width:20px;height:20px;right:5px}#brands .tile-desc{font-size:10px}#brands .tile-wordmark{font-size:15px}#brands .brand-caption{font-size:10px;margin-top:11px}#brands .brand-caption .text-link{font-size:11px}#categories{margin-top:18px}#categories .category-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#categories .category-tile{min-height:84px}}
+@media(max-width:359px){#brands{padding:12px 9px}#brands .brand-tile{padding-right:20px}#brands .tile-arrow{right:3px;width:17px;height:17px}#brands .tile-wordmark{font-size:13px}#brands .tile-desc{font-size:9px}}
+@media(prefers-reduced-motion:reduce){#brands .brand-tile{transition:none}}

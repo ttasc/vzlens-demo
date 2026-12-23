@@ -100,3 +100,6 @@ Tham khảo: https://hapakristin.com/ (mua theo màu), https://hapakristin.sg/pa
 
 ### Bố cục và hiệu ứng V7 cập nhật
 Bento discovery: desktop đặt danh mục bên cạnh hệ sinh thái thương hiệu, tablet/mobile xếp dọc. Các khối nội dung còn lại giữ đủ như V6. Nền nhiều lớp radial/linear gradient; dark có họa tiết sao tĩnh bằng CSS, không dùng video hay canvas. Nút quay về đầu trang bên phải hiện khi cuộn 320px, nằm trên cụm social desktop và trên bottom nav mobile, hỗ trợ reduced motion. Kiểm tra lại 48 tổ hợp theme/viewport bằng Chromium, kiểm tra đổi theme, tìm kiếm và quay đầu trang desktop/mobile. Không phát hiện tràn ngang, ảnh lỗi hay lỗi JS trong bài kiểm tra. Không có dữ liệu A/B test; ảnh và nội dung demo kế thừa V6.
+
+## V7.1 — Brand Showcase
+Tách khối Bento thành hai section độc lập. Thứ tự: Hero → Khám phá các thương hiệu → Livestream / VZ CHANNEL → Danh mục sản phẩm → Dịch vụ & social. Thương hiệu có nền aurora riêng, tiêu đề và logo lớn hơn; giữ 6 theme và các chức năng V7. Ba thương hiệu chưa xác nhận vẫn được đánh dấu minh họa.
